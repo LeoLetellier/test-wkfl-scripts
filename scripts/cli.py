@@ -1,10 +1,20 @@
+#!python
 import typer
 
-from test_wkfl_scripts.hello import hello
+from src.test_wkfl_scripts.hello import hello
+
 
 def main(name: str):
     print(hello(name))
 
 
-if __name__ == "__main__":
+def cli():
     typer.run(main)
+
+
+if __name__ == "__main__":
+    import sys
+
+    print(sys.executable)
+
+    cli()

@@ -1,4 +1,3 @@
-# workflows/hello_batch.smk
 from pathlib import Path
 
 configfile: "config/hello.yaml"          # contains:  names_file: names.txt  /  outdir: results
