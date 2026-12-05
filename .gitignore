@@ -10,7 +10,10 @@ wheels/
 .venv
 
 # Snakemake
-.snakemake
+.snakemake/
 
-# Examples
+# Examples results
 examples/results
+
+# Install venv tests
+install/

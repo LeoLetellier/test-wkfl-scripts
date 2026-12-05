@@ -1,0 +1,16 @@
+{
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll.ruff": "explicit",
+      "source.organizeImports.ruff": "explicit"
+    }
+  },
+  "ruff.importStrategy": "fromEnvironment",
+  "[snakemake]": {
+    "editor.defaultFormatter": "tfehlmann.snakefmt",
+    "editor.formatOnSave": true
+  },
+  "snakefmt.importStrategy": "fromEnvironment"
+}

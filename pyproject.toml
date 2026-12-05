@@ -18,7 +18,9 @@ build-backend = "hatchling.build"
 
 [dependency-groups]
 dev = [
+    "pytest>=9.2.0",
     "ruff>=0.17.6",
+    "snakefmt>=2.1.0",
 ]
 
 [tool.hatch.build.targets.wheel]
