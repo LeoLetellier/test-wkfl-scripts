@@ -1,7 +1,7 @@
 #!python
 import typer
 
-from src.test_wkfl_scripts.hello import hello
+from test_wkfl_scripts.hello import hello
 
 
 def main(name: str):

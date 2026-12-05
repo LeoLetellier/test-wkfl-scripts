@@ -24,7 +24,7 @@ dev = [
 ]
 
 [tool.hatch.build.targets.wheel]
-packages = ["scripts", "test_wkfl_scripts", "workflows"]
+packages = ["scripts", "src/test_wkfl_scripts", "workflows"]
 
 # Will install all scripts in scripts folder
 [tool.hatch.build.targets.wheel.shared-scripts]
